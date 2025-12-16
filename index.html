@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photocopy Order – One Page Website</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+background-color: #f3f4f6;
+color: #333;
+}
+header {
+background-color: #1f2937;
+color: #ffffff;
+padding: 50px 20px;
+text-align: center;
+}
+main {
+max-width: 800px;
+margin: 40px auto;
+background: #ffffff;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+h2 {
+margin-bottom: 20px;
+}
+label {
+display: block;
+margin-top: 15px;
+font-weight: bold;
+}
+input {
+width: 100%;
+padding: 10px;
+margin-top: 6px;
+border: 1px solid #ccc;
+border-radius: 5px;
+font-size: 1rem;
+}
+button {
+margin-top: 25px;
+padding: 12px 20px;
+background-color: #2563eb;
+color: #ffffff;
+border: none;
+border-radius: 5px;
+font-size: 1rem;
+cursor: pointer;
+}
+button:hover {
+background-color: #1d4ed8;
+}
+footer {
+text-align: center;
+padding: 20px;
+color: #666;
+}
+</style>
+</head>
+<body>
+
+
+<header>
+<h1>Photocopy & Printing Order Form</h1>
+<p>Please fill in all fields to place your order</p>
+</header>
+
+
+<main>
+<h2>Customer Information</h2>
+
+
+<!--
+This form sends all entered data directly to israelyilma@gmail.com
+using the free FormSubmit service. No backend server is required.
+-->
+
+
+<form action="https://formsubmit.co/israelyilma@gmail.com" method="POST">
+
+
+<!-- Configuration -->
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_subject" value="New Photocopy Order Received">
+<input type="hidden" name="_template" value="table">
+
+
+<label for="fullname">Full Name</label>
+<input type="text" id="fullname" name="Full Name" required>
+
+
+<label for="address">Address</label>
+<input type="text" id="address" name="Address" required>
+
+
+<label for="copies">Number of Copies</label>
+<input type="number" id="copies" name="Number of Copies" min="1" required>
+
+
+<label for="currentDate">Current Date</label>
+<input type="date" id="currentDate" name="Current Date" required>
+
+
+<label for="deliveryDate">Delivery Date</label>
+<input type="date" id="deliveryDate" name="Delivery Date" required>
+
+
+<button type="submit">Send Order</button>
+</form>
+</main>
+
+
+<footer>
+<p>&copy; 2025 Photocopy & Printing Service</p>
+</footer>
+
+
+</body>
+</html>
